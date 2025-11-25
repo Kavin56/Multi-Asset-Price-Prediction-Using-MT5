@@ -1,4 +1,4 @@
-# 📊 BITCOIN PRICE PREDICTION USING METATRADER
+# 📊 Multi Asset Price Prediction Using MT5
 
 ## 🚀 Overview
 
